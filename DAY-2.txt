@@ -1,0 +1,163 @@
+DAY 2 — DATA TYPES, COMPARISONS, AND SEQUENCES 
+
+Topic 1 — Data Types and type() 
+
+1. Display the Python type of each value: 25, 25.0, the text "25", 
+   and the Boolean value True. 
+
+print(type(25))
+print(type(25.0))
+print(type("25"))
+print(type(True))
+
+Output:
+<class 'int'>
+<class 'float'>
+<class 'str'>
+<class 'bool'>
+
+2. Create a complex number with real part 10 and imaginary part 5. Display its type, real part, and imaginary part.
+
+num = 10 + 5j
+print(type(num))
+print(num.real)
+print(num.imag)
+
+Output:
+<class 'complex'>
+10.0
+5.0
+
+3. Display the types of Boolean False and text "False".
+
+print(type(False))
+print(type("False"))
+
+Output:
+<class 'bool'>
+<class 'str'>
+
+4. Give a variable the number 10 and display its type. Give the same variable the text "Ten" and display its type again.
+
+x = 10
+print(type(x))
+
+x = "Ten"
+print(type(x))
+
+Output:
+<class 'int'>
+<class 'str'>
+
+===========================================================================================================================
+
+Topic 2 — Boolean Values and Comparison Operators
+
+5. Two students scored 75 and 60. Display whether the scores are equal.
+
+score1 = 75
+score2 = 60
+print(score1 == score2)
+
+Output:
+False
+
+
+6. Two files are 8 MB and 5 MB. Display whether their sizes are different.
+
+file1 = 8
+file2 = 5
+
+print(file1 != file2)
+
+Output:
+True
+
+7. Ravi is 20 and Anita is 22. Display whether Ravi is younger than Anita and whether Anita is older than Ravi.
+
+Ravi = 20
+Anita = 22
+
+print(Ravi < Anita)
+print(Anita > Ravi)
+
+Output:
+True
+True
+
+8. A student scored 40 and the pass mark is 40. Display whether the score is greater than or equal to the pass mark.
+
+score = 40
+pass_mark = 40
+
+print(score >= pass_mark)
+
+Output:
+True
+
+9. A bag weighs 15 kg and the limit is 15 kg. Display whether the bag's weight is less than or equal to the limit.
+
+weight = 15
+limit = 15
+
+print(weight <= limit)
+
+Output:
+True
+
+======================================================================================================================
+Topic 3 — Order, Indexing, Slicing, and Length
+
+Raju, Ram, Krishna, Arun, John.
+
+10. Store the names in a list and display them in the given order.
+
+names = ["Raju", "Ram", "Krishna", "Arun", "John"]
+
+print(names)
+
+Output:
+['Raju', 'Ram', 'Krishna', 'Arun', 'John']
+
+
+11. Display the third name using a positive index.
+
+print(names[2])
+
+Output:
+print(names[2])
+
+12. Display the second-last name using a negative index.
+
+print(names[-2])
+
+Output:
+Arun
+
+13. Use one slice to display the first three names, then another slice to display the last two names.
+
+print(names[0:3])
+print(names[-2:])
+
+Output:
+['Raju', 'Ram', 'Krishna']
+['Arun', 'John']
+
+14. Display the total number of names. Then display the first name using indexing and a one-item list containing it using slicing. Show the type of both results.
+
+print(len(names))
+
+first_name = names[0]
+print(first_name)
+print(type(first_name))
+
+first_list = names[0:1]
+print(first_list)
+print(type(first_list))
+
+Output:
+5
+Raju
+<class 'str'>
+['Raju']
+<class 'list'>
